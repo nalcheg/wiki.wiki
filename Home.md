@@ -1,3 +1,4 @@
 Ссылки
 ======
 * [[linux sysctl]]
+* [[Mysql]]

@@ -1,14 +1,14 @@
 Производительность
 ==================
-* `vm.swappiness=1` - при каком % свободной оперативной памяти будет задействован своп, 0 - своп выключен
-* `vm.vfs_cache_pressure=50` - [почему ставить 50?](https://rudd-o.com/linux-and-free-software/tales-from-responsivenessland-why-linux-feels-slow-and-how-to-fix-that) | [This percentage value controls the tendency of the kernel to reclaim the memory which is used for caching of directory and inode objects.](https://www.kernel.org/doc/Documentation/sysctl/vm.txt)
+* `vm.swappiness=1` # при каком % свободной оперативной памяти будет задействован своп, 0 - своп выключен
+* `vm.vfs_cache_pressure=50` # [почему ставить 50?](https://rudd-o.com/linux-and-free-software/tales-from-responsivenessland-why-linux-feels-slow-and-how-to-fix-that) | [This percentage value controls the tendency of the kernel to reclaim the memory which is used for caching of directory and inode objects.](https://www.kernel.org/doc/Documentation/sysctl/vm.txt)
 
 
 
 
 Сеть
 ====
-* `net.ipv4.ip_forward=1` - включение форвардинга пакетов
-* `net.ipv6.conf.all.disable_ipv6 = 1` - выключение ipv6
-* `net.ipv6.conf.default.disable_ipv6 = 1` - выключение ipv6
-* `net.ipv6.conf.lo.disable_ipv6 = 1` - выключение ipv6
+* `net.ipv4.ip_forward=1` # включение форвардинга пакетов
+* `net.ipv6.conf.all.disable_ipv6 = 1` # выключение ipv6
+* `net.ipv6.conf.default.disable_ipv6 = 1` # выключение ipv6
+* `net.ipv6.conf.lo.disable_ipv6 = 1` # выключение ipv6

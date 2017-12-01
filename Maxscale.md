@@ -1,0 +1,1 @@
+https://www.kami-no.ru/?p=39

@@ -1,5 +1,5 @@
 * `service supervisor restart` перезапуск всех отслеживаемых приложений, без обновления конфигов
-* `supervisorctl restart <app>` перезапуск приложения <app>, без обновления конфига
-* `supervisorctl restart <app>:` перезапуск всех экземпляров приложения <app>, без обновления конфига
+* `supervisorctl restart %APP_NAME%` перезапуск приложения %APP_NAME%, без обновления конфига
+* `supervisorctl restart %APP_NAME%:` перезапуск всех экземпляров приложения %APP_NAME%, без обновления конфига
 * `supervisorctl reread` обновление конфигов всех приложений, без перезапуска
 * `supervisorctl update` перезапуск приложений для которых обновился конфиг

@@ -1,3 +1,7 @@
-<pre>echo "83498543893452" | awk '{ sum=$1 ; hum[1024**3]="Gb";hum[1024**2]="Mb";hum[1024]="Kb"; for (x=1024**3; x>=1024; x/=1024){ if (sum>=x) { printf "%.2f %s\n",sum/x,hum[x];break } }}'</pre>
-<pre>sed -e 's/# "\\e\[5\~": history-search-backward/"\\e\[5\~": history-search-backward/g' /etc/inputrc
-sed -e 's/# "\\e\[6\~": history-search-forward/"\\e\[6\~": history-search-forward/g' /etc/inputrc</pre>
+```bash
+echo "83498543893452" | awk '{ sum=$1 ; hum[1024**3]="Gb";hum[1024**2]="Mb";hum[1024]="Kb"; for (x=1024**3; x>=1024; x/=1024){ if (sum>=x) { printf "%.2f %s\n",sum/x,hum[x];break } }}'
+```
+```bash
+sed -e 's/# "\\e\[5\~": history-search-backward/"\\e\[5\~": history-search-backward/g' /etc/inputrc
+sed -e 's/# "\\e\[6\~": history-search-forward/"\\e\[6\~": history-search-forward/g' /etc/inputrc
+```

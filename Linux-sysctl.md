@@ -19,7 +19,7 @@
 * `net.core.netdev_max_backlog = 10000` # длина очереди для входящих пакетов
 * `net.core.somaxconn = 262144` # количество возможных подключений к сокету
 
-увеличение буферов памяти под сетевые соединения
+#увеличение буферов памяти под сетевые соединения
 * `net.core.wmem_max = 33554432`
 * `net.core.rmem_max = 33554432`
 * `net.core.rmem_default = 8388608`
@@ -27,7 +27,7 @@
 * `net.ipv4.tcp_rmem = 4096 8388608 16777216`
 * `net.ipv4.tcp_wmem = 4096 4194394 16777216`
 
-остальное
+#остальное
 * `net.ipv4.tcp_syncookies = 1`
 * `net.ipv4.tcp_max_syn_backlog = 262144`
 * `net.ipv4.tcp_max_tw_buckets = 720000`

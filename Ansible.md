@@ -1,10 +1,13 @@
-* <pre>ansible all -m ping</pre>
-* <pre>ansible all -s -a "ip a l"</pre>
-* <pre>ansible all -m raw -a "ip a l"</pre>
-* <pre>ansible all -m apt -a "name=mc state=removed force=yes"</pre>
-==Playbook examples==
-====Copy playbook====
-<pre>
+* `ansible all -m ping`
+* `ansible all -s -a "ip a l"`
+* `ansible all -m raw -a "ip a l"`
+* `ansible all -m apt -a "name=mc state=removed force=yes"`
+
+Playbook examples
+=================
+Copy playbook
+-------------
+```yml
 ---
 - hosts: all
   tasks:
@@ -12,9 +15,10 @@
       copy:
         src: /root/fileToCopy
         dest: /tmp/fileToCopy
-</pre>
-====Enable PgUp, PgDown search in bash====
-<pre>
+```
+Enable PgUp, PgDown search in bash
+----------------------------------
+```yml
 ---
 - hosts: all
   tasks:
@@ -28,4 +32,4 @@
         dest: /etc/inputrc
         regexp: '(\s+)# "\\e\[6\~"\: history-search-forward(\s+.*)?$'
         replace: '\1"\\e[6~": history-search-forward\2'
-</pre>
+```

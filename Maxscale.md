@@ -19,7 +19,7 @@ passwd=maxscaleUserPassword
 type=listener
 service=Splitter Service
 protocol=MySQLClient
-port=3308
+port=3306
 
 [dbserver1]
 type=server

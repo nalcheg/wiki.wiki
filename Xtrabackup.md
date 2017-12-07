@@ -3,8 +3,8 @@
 
 Создание и подготовка бэкапа
 ----------------------------
-* `xtrabackup --user=user --password=password --backup --target-dir=/root/backup`
-* `xtrabackup --user=user --password=password --prepare --target-dir=/root/backup`
+* `xtrabackup --user=user --password=password --backup --target-dir=/var/backups/xtrabackup`
+* `xtrabackup --user=user --password=password --prepare --target-dir=/var/backups/xtrabackup`
 
 Порядок восстановления с бэкапа
 -------------------------------

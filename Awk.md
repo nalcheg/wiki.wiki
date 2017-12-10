@@ -6,3 +6,25 @@ echo "83498543893452" | awk '{ sum=$1 ; hum[1024**3]="Gb";hum[1024**2]="Mb";hum[
 ```bash
 ls -l | awk '{sum += $5} END {print sum}'
 ```
+
+### Print columns
+Print the all columns:
+```bash
+awk '{print $0}' FILE
+```
+Print the first column:
+```bash
+awk '{print $1}' FILE
+```
+Print the second column:
+```bash
+awk '{print $2}' FILE
+```
+Print the last column:
+```bash
+awk '{print $NF}' FILE
+```
+Print multiple columns (the first and the third columns):
+```bash
+awk '{print $1 $3}' FILE
+```

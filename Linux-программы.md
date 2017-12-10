@@ -1,4 +1,5 @@
 * [[Awk]]
+* [[Bash]]
 * [[Git]]
 * [[Mysql]]
 * [[Supervisord]]

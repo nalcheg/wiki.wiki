@@ -1,5 +1,7 @@
 [[Xtrabackup]]
 ==============
+[[Maxscale]]
+==============
 
 Create db and user with grants
 ------------------------------

@@ -1,16 +1,26 @@
-==docker run parameters==
-===ports===
--p [host port]:[container port]
-===volumes===
--v [host path]:[container path]
-===restart===
---restart=always
-===example===
-<pre>docker run -dti --name containerName -h containerName -p 41230:22 -v /var/www/:/var/www/ --restart=always debian:latest</pre>
+Docker run parameters
+=====================
+ports
+-----
+```-p [host port]:[container port]```
 
-==Dockerfile==
-<pre>
-FROM php:7.1.9-alpine
+volumes
+-------
+```-v [host path]:[container path]```
+
+restart
+-------
+```--restart=always```
+
+example
+-------
+```docker run -dti --name containerName -h containerName -p 41230:22 -v /var/www/:/var/www/ --restart=always debian:latest```
+
+Dockerfile
+==========
+PHP daemon with Supervisor
+--------------------------
+```FROM php:7.1.9-alpine
 
 RUN apk add --no-cache bash supervisor libxml2-dev
 RUN mkdir /var/log/supervisor/
@@ -28,13 +38,19 @@ VOLUME /var/services/
 EXPOSE 9001
 
 ENTRYPOINT /entry.bash (или 'CMD /entry.bash')
-</pre>
-==Docker usefull containers==
-===Rabbitmq===
-<pre>docker run -d --hostname rabbit --name rabbit -p 15672:15672 -p 5671:5671 -p 5672:5672 -e RABBITMQ_DEFAULT_USER=user -e RABBITMQ_DEFAULT_PASS=password --restart=always rabbitmq:3-management-alpine</pre>
-===Portainer===
-<pre>docker run -d --hostname portainer --name portainer -p 9002:9000 -v /var/run/docker.sock:/var/run/docker.sock --restart=always portainer/portainer</pre>
+```
+Docker usefull containers
+=========================
+Rabbitmq
+--------
+```docker run -d --hostname rabbit --name rabbit -p 15672:15672 -p 5671:5671 -p 5672:5672 -e RABBITMQ_DEFAULT_USER=user -e RABBITMQ_DEFAULT_PASS=password --restart=always rabbitmq:3-management-alpine```
 
-==multi-service container==
-===links===
+Portainer
+---------
+```docker run -d --hostname portainer --name portainer -p 9002:9000 -v /var/run/docker.sock:/var/run/docker.sock --restart=always portainer/portainer```
+
+multi-service container
+=======================
+links
+-----
 https://docs.docker.com/engine/admin/multi-service_container/

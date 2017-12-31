@@ -1,16 +1,8 @@
 Docker run parameters
 =====================
-ports
------
-```-p [host port]:[container port]```
-
-volumes
--------
-```-v [host path]:[container path]```
-
-restart
--------
-```--restart=always```
+* ports ```-p [host port]:[container port]```
+* volumes ```-v [host path]:[container path]```
+* restart ```--restart=always```
 
 example
 -------
@@ -18,9 +10,10 @@ example
 
 Dockerfile
 ==========
-PHP daemon with Supervisor
---------------------------
-```FROM php:7.1.9-alpine
+сборка контейнера (в директории с Dokerfile)<br/>
+```docker build -t %NAME% .```
+<details><summary><strong>PHP daemon with Supervisor</strong></summary><pre>
+FROM php:7.1.9-alpine
 
 RUN apk add --no-cache bash supervisor libxml2-dev
 RUN mkdir /var/log/supervisor/
@@ -38,16 +31,17 @@ VOLUME /var/services/
 EXPOSE 9001
 
 ENTRYPOINT /entry.bash (или 'CMD /entry.bash')
-```
+</pre></details>
+
 Docker usefull containers
 =========================
-Rabbitmq
---------
-```docker run -d --hostname rabbit --name rabbit -p 15672:15672 -p 5671:5671 -p 5672:5672 -e RABBITMQ_DEFAULT_USER=user -e RABBITMQ_DEFAULT_PASS=password --restart=always rabbitmq:3-management-alpine```
+<details><summary><strong>Rabbitmq</strong></summary><pre>
+docker run -d --hostname rabbit --name rabbit -p 15672:15672 -p 5671:5671 -p 5672:5672 -e RABBITMQ_DEFAULT_USER=user -e RABBITMQ_DEFAULT_PASS=password --restart=always rabbitmq:3-management-alpine
+</pre></details>
 
-Portainer
----------
-```docker run -d --hostname portainer --name portainer -p 9002:9000 -v /var/run/docker.sock:/var/run/docker.sock --restart=always portainer/portainer```
+<details><summary><strong>Portainer</strong></summary><pre>
+docker run -d --hostname portainer --name portainer -p 9002:9000 -v /var/run/docker.sock:/var/run/docker.sock --restart=always portainer/portainer
+</pre></details>
 
 multi-service container
 =======================

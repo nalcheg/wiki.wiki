@@ -1,2 +1,5 @@
 * [Setup official doc](https://kubernetes.io/docs/setup/)
-* [Setup with kubspray](https://github.com/kubernetes-incubator/kubespray)
+<details><summary>Setup with kubspray</summary>
+<https://github.com/kubernetes-incubator/kubespray># ## 
+asdfasd
+</details>

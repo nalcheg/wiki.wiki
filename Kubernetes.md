@@ -1,5 +1,28 @@
-* [Setup official doc](https://kubernetes.io/docs/setup/)
+[Setup official doc](https://kubernetes.io/docs/setup/)
 <details><summary>Setup with kubspray</summary>
-<https://github.com/kubernetes-incubator/kubespray># ## 
-asdfasd
+<a href="https://github.com/kubernetes-incubator/kubespray">https://github.com/kubernetes-incubator/kubespray</a><br/>
+inventory/inventory.cfg<br/>
+<pre>
+kubemaster ansible_ssh_host=192.168.0.90  #ip=10.3.0.3
+kubnode1 ansible_ssh_host=192.168.0.91    #ip=10.3.0.4
+kubnode2 ansible_ssh_host=192.168.0.92    #ip=10.3.0.5<br/>
+[kube-master]
+kubemaster<br/>
+[etcd]
+kubemaster
+kubnode1
+kubnode2<br/>
+[kube-node]
+kubnode1
+kubnode2<br/>
+[k8s-cluster:children]
+kube-node
+kube-master
+</pre>
+roles/kubernetes/preinstall/tasks/verify-settings.yml
+<pre>поменять необходимые лимиты памяти (искать memory)</pre>
+inventory/group_vars/k8s-cluster.yml
+<pre>
+kube_network_plugin: выбрать из calico, contiv, weave or flannel
+</pre>
 </details>

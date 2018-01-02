@@ -25,4 +25,5 @@ inventory/group_vars/k8s-cluster.yml
 <pre>
 kube_network_plugin: выбрать из calico, contiv, weave or flannel
 </pre>
+<pre>ansible-playbook -u root -i inventory/inventory.cfg cluster.yml</pre>
 </details>

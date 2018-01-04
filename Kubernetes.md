@@ -28,7 +28,7 @@ kube_network_plugin: выбрать из calico, contiv, weave or flannel
 <pre>ansible-playbook -u root -i inventory/inventory.cfg cluster.yml</pre>
 </details>
 
-<details><summary>авторизация dashboard-admin.yaml</summary><pre>
+<details><summary>авторизация дэшборда dashboard-admin.yaml</summary><pre>
 kind: ClusterRoleBinding
 metadata:
   name: kubernetes-dashboard

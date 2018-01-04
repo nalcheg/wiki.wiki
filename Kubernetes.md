@@ -29,6 +29,7 @@ kube_network_plugin: выбрать из calico, contiv, weave or flannel
 </details>
 
 <details><summary>авторизация дэшборда dashboard-admin.yaml</summary><pre>
+apiVersion: rbac.authorization.k8s.io/v1beta1
 kind: ClusterRoleBinding
 metadata:
   name: kubernetes-dashboard

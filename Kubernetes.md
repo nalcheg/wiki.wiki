@@ -1,5 +1,5 @@
 [Setup official doc](https://kubernetes.io/docs/setup/)
-<details><summary>Setup with kubspray</summary>
+<details><summary>Setup with kubespray</summary>
 <a href="https://github.com/kubernetes-incubator/kubespray">https://github.com/kubernetes-incubator/kubespray</a><br/>
 inventory/inventory.cfg<br/>
 <pre>
@@ -27,3 +27,19 @@ kube_network_plugin: выбрать из calico, contiv, weave or flannel
 </pre>
 <pre>ansible-playbook -u root -i inventory/inventory.cfg cluster.yml</pre>
 </details>
+
+<details><summary>авторизация dashboard-admin.yaml</summary><pre>
+kind: ClusterRoleBinding
+metadata:
+  name: kubernetes-dashboard
+  labels:
+    k8s-app: kubernetes-dashboard
+roleRef:
+  apiGroup: rbac.authorization.k8s.io
+  kind: ClusterRole
+  name: cluster-admin
+subjects:
+- kind: ServiceAccount
+  name: kubernetes-dashboard
+  namespace: kube-system
+</pre></details>

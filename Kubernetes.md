@@ -44,3 +44,8 @@ subjects:
   name: kubernetes-dashboard
   namespace: kube-system
 </pre></details>
+
+<details><summary>"disable" RBAC for Helm</summary><pre>
+kubectl create clusterrolebinding permissive-binding --clusterrole=cluster-admin --user=admin --user=kubelet --group=system:serviceaccounts;
+</pre></details>
+

@@ -1,5 +1,5 @@
 [Setup official doc](https://kubernetes.io/docs/setup/)
-<details><summary>Setup with kubespray</summary>
+<details><summary>setup with kubespray</summary>
 <a href="https://github.com/kubernetes-incubator/kubespray">https://github.com/kubernetes-incubator/kubespray</a><br/>
 inventory/inventory.cfg<br/>
 <pre>
@@ -43,6 +43,14 @@ subjects:
 - kind: ServiceAccount
   name: kubernetes-dashboard
   namespace: kube-system
+</pre></details>
+
+<details><summary>что бы показывало графики CPU и памяти</summary><pre>
+kubectl create -f https://raw.githubusercontent.com/kubernetes/heapster/master/deploy/kube-config/influxdb/grafana.yaml
+kubectl create -f https://raw.githubusercontent.com/kubernetes/heapster/master/deploy/kube-config/influxdb/heapster.yaml
+kubectl apply -f https://raw.githubusercontent.com/kubernetes/heapster/master/deploy/kube-config/rbac/heapster-rbac.yaml
+
+kubectl get pod kubernetes-dashboard-417166742-nbglz -n kube-system -o yaml | kubectl replace --force -f -
 </pre></details>
 
 <details><summary>"disable" RBAC for Helm</summary><pre>

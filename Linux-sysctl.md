@@ -6,6 +6,7 @@
 ===================
 * `vm.swappiness=1` # при каком % свободной оперативной памяти будет задействован своп, 0 - своп выключен
 * `vm.vfs_cache_pressure=50` # [почему ставить 50?](https://rudd-o.com/linux-and-free-software/tales-from-responsivenessland-why-linux-feels-slow-and-how-to-fix-that) | [This percentage value controls the tendency of the kernel to reclaim the memory which is used for caching of directory and inode objects.](https://www.kernel.org/doc/Documentation/sysctl/vm.txt)
+* `vm.max_map_count=262144`
 
 #Сеть
 =====

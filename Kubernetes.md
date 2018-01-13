@@ -56,3 +56,19 @@ kubectl get pod kubernetes-dashboard-417166742-nbglz -n kube-system -o yaml | ku
 kubectl create clusterrolebinding permissive-binding --clusterrole=cluster-admin --user=admin --user=kubelet --group=system:serviceaccounts;
 </pre></details>
 
+<details><summary>NFS Persistent Volume example</summary><pre>
+apiVersion: v1
+kind: PersistentVolume
+metadata:
+ name: datavol
+ labels:
+   volume: my-volume
+spec:
+  accessModes:
+    - ReadWriteOnce
+  capacity:
+    storage: 50Gi
+  nfs:
+    server: 10.233.118.64
+    path: "/mnt/data"
+</pre></details>

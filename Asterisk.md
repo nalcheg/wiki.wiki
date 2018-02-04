@@ -58,3 +58,9 @@ exten => _X.,1,Log(NOTICE, OFFICE, Dialing out from ${CALLERID(all)} to SIP/elka
 exten => _X.,2,Dial(SIP/elkatest/${EXTEN},60)
 exten => _X.,n,Hangup()
 </pre>
+
+*** fop2 install ***
+<pre>
+sudo touch /etc/asterisk/extensions_additional.conf
+sudo touch /etc/asterisk/extensions_override_freepbx.conf
+</pre>

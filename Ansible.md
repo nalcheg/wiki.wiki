@@ -3,6 +3,11 @@
 * `ansible all -m raw -a "ip a l"`
 * `ansible all -m apt -a "name=mc state=removed force=yes"`
 
+AWX (Ansible Tower)
+===
+https://github.com/ansible/awx 
+
+
 Playbook examples
 =================
 Copy playbook

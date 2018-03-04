@@ -9,8 +9,8 @@
 
 Управление:
 ---
-``ipsec restart``
-``ipsec status``
+``ipsec restart``<br/>
+``ipsec status``<br/>
 ``ipsec statusall``
 
 Конфиги:

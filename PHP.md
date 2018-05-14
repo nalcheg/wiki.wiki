@@ -1,3 +1,6 @@
+[[Memprof]]
+---
+
 Test private/protected methods
 ------------------------------
 ```php

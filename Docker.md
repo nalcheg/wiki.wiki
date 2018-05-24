@@ -51,3 +51,4 @@ multi-service container
 links
 -----
 https://docs.docker.com/engine/admin/multi-service_container/
+https://success.docker.com/article/how-do-i-enable-the-remote-api-for-dockerd

@@ -33,3 +33,14 @@ public function invokeMethod(&$object, $methodName, array $parameters = array())
     return $method->invokeArgs($object, $parameters);
 }
 ```
+Test private/protected property
+---
+```php
+<?php
+$a = new A();
+$reflection = new \ReflectionClass($a);
+$property = $reflection->getProperty('privateProperty');
+$property->setAccessible(true);
+$property->setValue($a, 'new-value');
+echo $a->getPrivateProperty();
+```

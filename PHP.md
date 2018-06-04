@@ -33,7 +33,7 @@ public function invokeMethod(&$object, $methodName, array $parameters = array())
     return $method->invokeArgs($object, $parameters);
 }
 ```
-Test private/protected property
+Test private/protected property and constant
 ---
 ```php
 <?php
@@ -43,4 +43,5 @@ $property = $reflection->getProperty('privateProperty');
 $property->setAccessible(true);
 $property->setValue($a, 'new-value');
 echo $a->getPrivateProperty();
+echo $reflection->getConstant('CLASS_PRIVATE_CONSTANT');
 ```

@@ -46,6 +46,13 @@ docker run -d --hostname rabbit --name rabbit -p 15672:15672 -p 5671:5671 -p 567
 docker run -d --hostname portainer --name portainer -p 9002:9000 -v /var/run/docker.sock:/var/run/docker.sock --restart=always portainer/portainer
 </pre></details>
 
+networks reservations
+===
+```
+$ docker network create --subnet 172.19.0.0/16 reserved-172-19-0-0-16
+$ docker network create --subnet 172.23.0.0/16 reserved-172-23-0-0-16
+```
+
 multi-service container
 =======================
 links

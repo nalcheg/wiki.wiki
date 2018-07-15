@@ -1,5 +1,6 @@
 ### [[Xtrabackup]]
 ### [[Maxscale]]
+### [[Mysqldump]]
 
 Create db and user with grants
 ------------------------------

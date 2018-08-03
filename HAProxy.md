@@ -1,0 +1,1 @@
+https://federicofr.wordpress.com/2017/10/17/haproxy-and-dns-in-the-cloud/

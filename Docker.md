@@ -6,10 +6,20 @@ Docker run parameters
 * ports ```-p [host port]:[container port]```
 * volumes ```-v [host path]:[container path]```
 * restart ```--restart=always```
+* run with current user:
+```
+-v /etc/passwd:/etc/passwd:ro \
+-v /etc/group:/etc/group:ro \
+--user $(id -u):$(id -g) \
+```
 
-example
+Example
 -------
-```docker run -dti --name containerName -h containerName -p 41230:22 -v /var/www/:/var/www/ --restart=always debian:latest```
+```
+docker run -dti --name containerName -h containerName \
+           -p 41230:22 -v /var/www/:/var/www/ --restart=always \
+           debian:latest
+```
 
 Dockerfile
 ==========

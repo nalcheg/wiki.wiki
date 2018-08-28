@@ -9,3 +9,12 @@ rm ./composer-setup.php</pre>
 
 `composer update --ignore-platform-reqs`<br/>
 `composer require "alcaeus/mongo-php-adapter:^1.0"`
+
+Running PHP-CS-Fixer via Composer:
+----------------------------------
+```
+    "scripts": {
+        "cs-check": "php-cs-fixer -v fix --config=.php_cs --dry-run --diff",
+        "cs-fix": "php-cs-fixer -v fix --config=.php_cs --diff"
+    },
+```

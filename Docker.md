@@ -55,7 +55,7 @@ docker run -d --hostname rabbit --name rabbit -p 15672:15672 -p 5671:5671 -p 567
 <details><summary><strong>Portainer</strong></summary><pre>
 docker rm -f portainer
 docker pull portainer/portainer
-docker run -d --hostname portainer --name portainer -p 127.0.0.1:9002:9000 -v /var/run/docker.sock:/var/run/docker.sock portainer/portainer
+docker run -d --hostname portainer --name portainer -p 127.0.0.1:9002:9000 -v /var/run/docker.sock:/var/run/docker.sock portainer/portainer --admin-password '$2y$05$C.dWpnzGLvfNLclRhJ5XGOUHKxSA3j47KpSxQozzPAKUrkOCmMg42'
 </pre></details>
 
 networks reservations

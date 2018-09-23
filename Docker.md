@@ -61,8 +61,8 @@ docker run -d --hostname portainer --name portainer -p 127.0.0.1:9002:9000 -v /v
 networks reservations
 ===
 ```
-$ docker network create --subnet 172.19.0.0/16 reserved-172-19-0-0-16
-$ docker network create --subnet 172.23.0.0/16 reserved-172-23-0-0-16
+docker network create --subnet 172.19.0.0/16 reserved-172-19-0-0-16
+docker network create --subnet 172.23.0.0/16 reserved-172-23-0-0-16
 ```
 
 multi-service container

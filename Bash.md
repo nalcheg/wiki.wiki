@@ -3,4 +3,5 @@
 
 ```Bash
 VERSION="$(swagger version)"
-echo $VERSION```
+echo $VERSION
+```

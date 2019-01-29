@@ -46,7 +46,7 @@ EXPOSE 9001
 ENTRYPOINT /entry.bash (или 'CMD /entry.bash')
 </pre></details>
 
-Docker usefull containers
+Some Docker useful containers
 =========================
 <details><summary><strong>Rabbitmq</strong></summary><pre>
 docker run -d --hostname rabbit --name rabbit -p 15672:15672 -p 5671:5671 -p 5672:5672 -e RABBITMQ_DEFAULT_USER=user -e RABBITMQ_DEFAULT_PASS=password --restart=always rabbitmq:3-management-alpine

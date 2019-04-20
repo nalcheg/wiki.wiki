@@ -1,4 +1,5 @@
 ## Config Registry.
+Reverse proxy, Nginx for example, will terminate SSl for both: Gitlab and his Registry.
 
 Neccessary config strings for Gitlab with Registry behind reverse proxy:
 ```
@@ -10,5 +11,4 @@ registry_nginx['redirect_http_to_https'] = true
 
 registry['registry_http_addr'] = "0.0.0.0:5000"
 ```
-
-Reverse proxy, Nginx for example, will terminate SSl for both: Gitlab and his Registry.
+After `gitlab-ctl reconfigure` docker exec into Gitlab container and edit `/var/opt/gitlab/registry/config.yml` change in this file auth->token->real url to https, and after that restart nginx and registry. 

@@ -6,6 +6,10 @@ Combo example: php web server and xdebug from cli.\
 [[Memprof]]
 ---
 
+Accessing ang changing privates via Closure::bind
+---
+https://habr.com/en/post/450554/
+
 Test private/protected methods
 ------------------------------
 ```php

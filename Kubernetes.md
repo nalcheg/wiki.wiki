@@ -1,5 +1,4 @@
-[Setup official doc](https://kubernetes.io/docs/setup/)
-
+[Setup official doc](https://kubernetes.io/docs/setup/) \
 [[Helm]]
 <details><summary>setup with kubespray</summary>
 <a href="https://github.com/kubernetes-incubator/kubespray">https://github.com/kubernetes-incubator/kubespray</a><br/>

@@ -18,6 +18,7 @@ Running PHP-CS-Fixer via Composer:
         "cs-fix": "php-cs-fixer -v fix --config=.php_cs --diff"
     },
 ```
-Bash completion для Composer
----
-https://habr.com/ru/post/176715/
+
+
+[Bash completion для Composer](https://habr.com/ru/post/176715/)\
+[composer parallel install plugin](https://github.com/hirak/prestissimo)

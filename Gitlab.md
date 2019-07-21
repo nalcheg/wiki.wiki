@@ -19,4 +19,4 @@ gitlab-ctl restart registry
 gitlab-ctl restart nginx
 ```
 
-https://gl.krasit.org/help/user/project/clusters/index.md#adding-an-existing-kubernetes-cluster
+https://gitlab.com/help/user/project/clusters/index.md#adding-an-existing-kubernetes-cluster

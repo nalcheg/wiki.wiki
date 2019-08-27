@@ -1,2 +1,2 @@
 - hosts discovery\
-`nmap -sP 10.10.20.0/24`
+`nmap -sP -T5 10.10.20.0/24`

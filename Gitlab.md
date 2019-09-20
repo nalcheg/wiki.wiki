@@ -14,7 +14,6 @@ registry['registry_http_addr'] = "0.0.0.0:5000"
 After `gitlab-ctl reconfigure` docker exec into Gitlab container and edit `/var/opt/gitlab/registry/config.yml` change in this file auth->token->real url to https, and after that restart nginx and registry. 
 ```
 docker exec -ti gitlab bash
-#vi /var/opt/gitlab/registry/config.yml
 sed -i 's/http:\//https:\//g' /var/opt/gitlab/registry/config.yml
 gitlab-ctl restart registry
 gitlab-ctl restart nginx

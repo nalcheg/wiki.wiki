@@ -21,7 +21,7 @@ gitlab-ctl restart nginx
 
 ## Register runners
 ```bash
-gitlab-runner register -n --url %URL_TO_GITLAB% --registration-token %TOKEN% --executor shell --description "My Runner"`
+gitlab-runner register -n --url %URL_TO_GITLAB% --registration-token %TOKEN% --executor shell --description "My Runner"
 ```
 
 https://gitlab.com/help/user/project/clusters/index.md#adding-an-existing-kubernetes-cluster

@@ -6,3 +6,8 @@ defer func() {
     }
 }()
 ```
+---
+generate mocks with gomock
+```bash
+mockgen -source=subdirectory/service.go -destination mocks/service_mock.go -package mocks
+```

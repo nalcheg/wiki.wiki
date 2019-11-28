@@ -1,6 +1,6 @@
-Compile
+Install
 ---
-
+https://docs.opencv.org/trunk/d7/d9f/tutorial_linux_install.html \
 https://www.teknotut.com/en/install-opencv-4-on-ubuntu-18-04-bionic-beaver/
 
 

@@ -1,8 +1,12 @@
-defer with error handling
+```bash
+go test -coverprofile=cover.out ./...
+go tool cover -html=cover.out
+```
+---
 ```go
 defer func() {
     if err := connection.Close(); err != nil {
-        log.Printf("%v", err)
+        log.Print(err)
     }
 }()
 ```

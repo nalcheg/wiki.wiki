@@ -47,7 +47,7 @@ ENTRYPOINT /entry.bash (или 'CMD /entry.bash')
 </pre></details>
 
 Some Docker useful containers
-=========================
+=============================
 <details><summary><strong>Rabbitmq</strong></summary><pre>
 docker run -d --hostname rabbit --name rabbit -p 15672:15672 -p 5671:5671 -p 5672:5672 -e RABBITMQ_DEFAULT_USER=user -e RABBITMQ_DEFAULT_PASS=password --restart=always rabbitmq:3-management-alpine
 </pre></details>
@@ -56,6 +56,22 @@ docker run -d --hostname rabbit --name rabbit -p 15672:15672 -p 5671:5671 -p 567
 docker rm -f portainer
 docker pull portainer/portainer
 docker run -d --hostname portainer --name portainer -p 127.0.0.1:9002:9000 -v /var/run/docker.sock:/var/run/docker.sock portainer/portainer --admin-password '$2y$05$C.dWpnzGLvfNLclRhJ5XGOUHKxSA3j47KpSxQozzPAKUrkOCmMg42'
+</pre></details>
+
+<details><summary><strong>Webdevops Dockerfile example</strong></summary><pre>
+#!/usr/bin/env bash
+#docker run -d -t \
+docker run -ti --rm \
+        -v `pwd`:/app/ \
+        -p 22280:80 \
+        -e WEB_DOCUMENT_ROOT="/app/web/" \
+        -e PHP_DEBUGGER="xdebug" \
+        -e XDEBUG_REMOTE_AUTOSTART="1" \
+        -e XDEBUG_REMOTE_HOST="10.0.0.1" \
+        -e XDEBUG_REMOTE_PORT="9001" \
+        -e PHP_IDE_CONFIG="serverName=_" \
+        --name container_name \
+        webdevops/php-nginx-dev:7.4
 </pre></details>
 
 networks reservations

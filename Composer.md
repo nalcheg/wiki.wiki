@@ -12,8 +12,9 @@ rm ./composer-setup.php</pre>
 
 PHP linters:
 ---
+`composer require --dev friendsofphp/php-cs-fixer` (has more GitHub stars)\
+`composer require --dev phpstan/phpstan` (has more GitHub stars)\
 `composer require --dev squizlabs/php_codesniffer`\
-`composer require --dev friendsofphp/php-cs-fixer`\
 `composer require --dev vimeo/psalm`
 
 Running PHP-CS-Fixer via Composer:

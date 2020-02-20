@@ -10,9 +10,14 @@ rm ./composer-setup.php</pre>
 `composer update --ignore-platform-reqs`<br/>
 `composer require "alcaeus/mongo-php-adapter:^1.0"`
 
+PHP linters:
+---
+`composer require --dev squizlabs/php_codesniffer`\
+`composer require --dev friendsofphp/php-cs-fixer`\
+`composer require --dev vimeo/psalm`
+
 Running PHP-CS-Fixer via Composer:
 ----------------------------------
-composer require --dev squizlabs/php_codesniffer
 ```
     "scripts": {
         "cs-check": "php-cs-fixer -v fix --config=.php_cs --dry-run --diff",

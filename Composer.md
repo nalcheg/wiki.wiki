@@ -12,6 +12,7 @@ rm ./composer-setup.php</pre>
 
 Running PHP-CS-Fixer via Composer:
 ----------------------------------
+composer require --dev squizlabs/php_codesniffer
 ```
     "scripts": {
         "cs-check": "php-cs-fixer -v fix --config=.php_cs --dry-run --diff",

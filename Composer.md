@@ -27,4 +27,4 @@ Running PHP-CS-Fixer via Composer:
 
 
 [Bash completion для Composer](https://habr.com/ru/post/176715/)\
-[composer parallel install plugin](https://github.com/hirak/prestissimo)
+[Composer parallel install plugin](https://github.com/hirak/prestissimo)

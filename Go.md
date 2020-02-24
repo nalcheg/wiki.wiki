@@ -1,4 +1,8 @@
 ```bash
+CGO_ENABLED=0 GOOS=linux go build -ldflags '-w -s' -a -installsuffix cgo -o executable-file-name ./cmd/main.go
+```
+---
+```bash
 go test -coverprofile=cover.out ./...
 go tool cover -html=cover.out
 ```

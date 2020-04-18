@@ -80,6 +80,8 @@ networks reservations
 docker network create --subnet 172.19.0.0/16 reserved-172-19-0-0-16
 docker network create --subnet 172.23.0.0/16 reserved-172-23-0-0-16
 ```
+you should manually delete bridge interface after docker service restart
+
 resolve Docker net names from host
 ===
 https://hub.docker.com/r/defreitas/dns-proxy-server/

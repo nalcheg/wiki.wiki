@@ -80,7 +80,10 @@ networks reservations
 docker network create --subnet 172.19.0.0/16 reserved-172-19-0-0-16
 docker network create --subnet 172.23.0.0/16 reserved-172-23-0-0-16
 ```
-you should manually delete bridge interface after docker service restart
+you should manually delete reservation bridge interface ip address after docker service restart
+```bash
+sudo ip a d 172.20.0.1/16 dev br-d72da84fb380
+```
 
 resolve Docker net names from host
 ===

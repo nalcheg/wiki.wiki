@@ -3,8 +3,10 @@
 
 Run PHP builtin webserver with XDebug
 ---
-Combo example: php web server and xdebug from cli.\
-`php -dxdebug.remote_enable=1 -dxdebug.remote_port=9000 -dxdebug.remote_host=10.0.0.1 -S 0.0.0.0:8000 -t /var/www/lumen/public/`
+Combo example: php web server and xdebug from cli. \
+```shell
+php -dxdebug.remote_enable=1 -dxdebug.remote_port=9000 -dxdebug.remote_host=10.0.0.1 -S 0.0.0.0:8000 -t /var/www/lumen/public/
+```
 
 [[Memprof]]
 ---

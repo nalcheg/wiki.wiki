@@ -1,3 +1,5 @@
+https://medium.com/swlh/https-medium-com-iximiuz-laymans-iptables-101-9277f9072afb
+
 Проброс порта в одной сети 
 --------------------------
 например 192.168.0.73:3388 на 192.168.0.75:3306

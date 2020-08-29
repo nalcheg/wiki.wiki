@@ -1,3 +1,8 @@
+https://golangci.com/
+```bash
+docker run -ti --rm -v `pwd`:/goapp golangci/build-runner golangci-lint -v run
+```
+---
 ```bash
 CGO_ENABLED=0 GOOS=linux go build -ldflags '-w -s' -a -installsuffix cgo -o executable-file-name ./cmd/main.go
 ```

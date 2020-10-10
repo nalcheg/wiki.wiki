@@ -11,6 +11,8 @@ http://xgu.ru/wiki/TCP_tuning
 
 http://fx-files.ru/archives/602
 
+[Collection of /etc/sysctl.conf networking notes. Collection of sysctl networking notes.](https://bl.ocks.org/magnetikonline/2760f98f6bf654d5ad79)
+
 ---
 [[Linux-sysctl#Сеть]]
 

@@ -52,6 +52,12 @@ Some Docker useful containers
 docker run -d --hostname rabbit --name rabbit -p 15672:15672 -p 5671:5671 -p 5672:5672 -e RABBITMQ_DEFAULT_USER=user -e RABBITMQ_DEFAULT_PASS=password --restart=always rabbitmq:3-management-alpine
 </pre></details>
 
+<details><summary><strong>Portainer EE, with admin password = `adminadminadmin`</strong></summary><pre>
+docker rm -f portainer
+docker pull portainer/portainer-ee
+docker run -d --hostname portainer --name portainer -p 127.0.0.1:9002:9000 -v /var/run/docker.sock:/var/run/docker.sock portainer/portainer-ee --admin-password '$2y$05$5Aj8eLs.17WkWB6MNKB2u.Np3yn2mPsn/mgikzY0rgYQfEcWw/7wO'
+</pre></details>
+
 <details><summary><strong>Portainer, with admin password = `adminadminadmin`</strong></summary><pre>
 docker rm -f portainer
 docker pull portainer/portainer-ce
